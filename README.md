@@ -12,16 +12,16 @@
 ## technologies i work with
 
 **languages**  
-Python, JavaScript
+Python, Java
 
 **web development**  
-React, Streamlit, FastAPI, HTML, CSS
+HTML, CSS, Javascript(Fundamentals), Reactjs, FastAPI, MySql
 
 **ai & machine learning**  
 TensorFlow, Keras, spaCy, Sentence Transformers, Groq API
 
 **tools & platforms**  
-Git, GitHub, Hugging Face Spaces
+Git, GitHub
 
 ## a little about me
 

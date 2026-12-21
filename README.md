@@ -7,7 +7,7 @@
 - **[QSkill AI/ML Internship](https://github.com/Krish0503/qskill-ai-ml-internship)** — two machine learning projects that predict house prices and classify SMS messages as spam or legitimate. → [Code](https://github.com/Krish0503/qskill-ai-ml-internship)
 - **[AI Gym Coach](https://ai-gym-coach-05.netlify.app/)** — an AI-powered fitness coach that tracks exercises, counts reps, analyzes posture, and provides real-time voice feedback using computer vision and generative AI. → [Code](https://github.com/Krish0503/AI-GYM-Coach)
 - **[FasalSuraksha](https://github.com/Krish0503/FasalSuraksha)** — a crop disease detection app that uses EfficientNetB4 to classify uploaded leaf photos. → [Code](https://github.com/Krish0503/FasalSuraksha)
-- **ATS Resume Scorer** — a web app that compares a resume with a job description, scores the match, and suggests improvements using semantic similarity and an LLM.
+- **[ATS Resume Scorer](https://github.com/Krish0503/AI-Resume-Screening-Job-Matching)** — a web app that compares a resume with a job description, scores the match, and suggests improvements using semantic similarity and an LLM. → [Code](https://github.com/Krish0503/AI-Resume-Screening-Job-Matching)
 
 ## technologies i work with
 

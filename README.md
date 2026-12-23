@@ -1,4 +1,4 @@
-# hi there, i'm krish barman 👋
+# hHi there, i'm krish barman 👋
 
 ![GitHub contribution streak](https://streak-stats.demolab.com/?user=Krish0503&theme=dark&hide_border=true)
 

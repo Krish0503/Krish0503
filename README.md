@@ -6,7 +6,7 @@
 
 - **[QSkill AI/ML Internship](https://github.com/Krish0503/qskill-ai-ml-internship)** — two machine learning projects that predict house prices and classify SMS messages as spam or legitimate. → [Code](https://github.com/Krish0503/qskill-ai-ml-internship)
   
-- **[AttendIQ](https://attend-iq-05.vercel.app/)** — AI-powered attendance management system using facial and voice recognition → [Code](https://github.com/Krish0503/AttenIQ)
+- **[AttendIQ](https://attend-iq-05.vercel.app/)** — AttendIQ is an AI-powered classroom attendance system that uses facial recognition and voice biometrics to automate attendance tracking, with dedicated teacher and student portals, QR-based enrollment, and attendance analytics. → [Code](https://github.com/Krish0503/AttenIQ)
 
 - **[AI Gym Coach](https://ai-gym-coach-05.netlify.app/)** — an AI-powered fitness coach that tracks exercises, counts reps, analyzes posture, and provides real-time voice feedback using computer vision and generative AI. → [Code](https://github.com/Krish0503/AI-GYM-Coach)
 
